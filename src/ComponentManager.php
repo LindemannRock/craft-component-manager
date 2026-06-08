@@ -141,9 +141,6 @@ class ComponentManager extends Plugin
         );
         PluginHelper::applyPluginNameFromConfig($this);
 
-        // Register Twig extension for plugin name helpers
-        Craft::$app->view->registerTwigExtension(new \lindemannrock\componentmanager\twigextensions\PluginNameExtension());
-
         // Register variable
         Event::on(
             CraftVariable::class,
