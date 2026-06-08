@@ -36,6 +36,20 @@ class SettingsController extends Controller
     }
 
     /**
+     * @inheritdoc
+     */
+    public function beforeAction($action): bool
+    {
+        if (!parent::beforeAction($action)) {
+            return false;
+        }
+
+        $this->requirePermission('accessPlugin-component-manager');
+
+        return true;
+    }
+
+    /**
      * Settings index - redirect to general
      *
      * @return Response

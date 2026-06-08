@@ -27,15 +27,25 @@ class PreviewController extends Controller
     /**
      * @inheritdoc
      */
-    protected array|int|bool $allowAnonymous = ['render', 'iframe'];
-
-    /**
-     * @inheritdoc
-     */
     public function init(): void
     {
         parent::init();
         $this->setLoggingHandle('component-manager');
+    }
+
+    /**
+     * @inheritdoc
+     */
+    public function beforeAction($action): bool
+    {
+        if (!parent::beforeAction($action)) {
+            return false;
+        }
+
+        // Preview is a Control Panel feature - never expose component rendering anonymously
+        $this->requirePermission('accessPlugin-component-manager');
+
+        return true;
     }
     
     /**
@@ -107,9 +117,11 @@ class PreviewController extends Controller
         }
         
         if (!$componentName) {
-            // Log the full URL for debugging
-            $fullUrl = $request->getAbsoluteUrl();
-            throw new \Exception("Component name is required. URL: " . $fullUrl);
+            // Only surface the request URL in dev (avoid leaking it in production errors)
+            if (Craft::$app->getConfig()->getGeneral()->devMode) {
+                throw new \Exception('Component name is required. URL: ' . $request->getAbsoluteUrl());
+            }
+            throw new \Exception('Component name is required');
         }
         
         // Parse props from JSON
@@ -136,9 +148,12 @@ class PreviewController extends Controller
         $component = $plugin->discovery->getComponent($componentName);
         
         if (!$component) {
-            // List available components for debugging
-            $available = array_keys($components);
-            throw new \Exception("Component '{$componentName}' not found. Available: " . implode(', ', $available));
+            // Only enumerate available components in dev (avoid leaking the component list in production)
+            if (Craft::$app->getConfig()->getGeneral()->devMode) {
+                $available = array_keys($components);
+                throw new \Exception("Component '{$componentName}' not found. Available: " . implode(', ', $available));
+            }
+            throw new \Exception('Component not found');
         }
         
         // Always try to load example data (including for default)

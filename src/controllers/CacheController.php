@@ -41,9 +41,10 @@ class CacheController extends Controller
     public function actionClear(): Response
     {
         $this->requirePostRequest();
-        
+        $this->requirePermission('accessPlugin-component-manager');
+
         $plugin = ComponentManager::getInstance();
-        
+
         // Clear the component cache
         $plugin->cache->clearCache();
         

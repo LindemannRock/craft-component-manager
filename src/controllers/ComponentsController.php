@@ -73,9 +73,11 @@ class ComponentsController extends Controller
      */
     public function actionDocumentation(): Response
     {
+        $this->requirePermission('accessPlugin-component-manager');
+
         $plugin = ComponentManager::getInstance();
         $settings = $plugin->getSettings();
-        
+
         // Check if documentation is enabled
         if (!$settings->enableDocumentation) {
             Craft::$app->getSession()->setError(Craft::t('component-manager', 'Component documentation is disabled. Enable it in the plugin settings.'));
@@ -101,8 +103,10 @@ class ComponentsController extends Controller
      */
     public function actionDetail(string $componentName): Response
     {
+        $this->requirePermission('accessPlugin-component-manager');
+
         $plugin = ComponentManager::getInstance();
-        
+
         // Get the component
         $component = $plugin->discovery->getComponent($componentName);
         
@@ -138,9 +142,11 @@ class ComponentsController extends Controller
      */
     public function actionExportDocumentation(): Response
     {
+        $this->requirePermission('accessPlugin-component-manager');
+
         $plugin = ComponentManager::getInstance();
         $settings = $plugin->getSettings();
-        
+
         // Check if documentation is enabled
         if (!$settings->enableDocumentation) {
             Craft::$app->getSession()->setError(Craft::t('component-manager', 'Component documentation is disabled. Enable it in the plugin settings.'));
