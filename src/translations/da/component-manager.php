@@ -15,11 +15,11 @@ return [
     // Navigation
     'Components' => 'Komponenter',
     'Documentation' => 'Dokumentation',
-    'Logs' => 'Logge',
+    'Logs' => 'Logfiler',
     'Settings' => 'Indstillinger',
-    'View logs' => 'Vis logge',
-    'View system logs' => 'Vis systemlogge',
-    'Download system logs' => 'Download systemlogge',
+    'View logs' => 'Vis logfiler',
+    'View system logs' => 'Vis systemlogfiler',
+    'Download system logs' => 'Download systemlogfiler',
 
     // Common
     'Yes' => 'Ja',
@@ -49,8 +49,8 @@ return [
     'Slots' => 'Slots',
 
     // Controller messages
-    'Settings saved.' => 'Indstillingerne er gemt.',
-    'Could not save settings.' => 'Indstillingerne kunne ikke gemmes.',
+    'Settings saved.' => 'Indstillinger gemt.',
+    'Could not save settings.' => 'Kunne ikke gemme indstillingerne.',
     'Component documentation is disabled. Enable it in the plugin settings.' => 'Komponentdokumentation er deaktiveret. Aktiver den i plugin-indstillingerne.',
     'Component cache cleared successfully.' => 'Komponentcachen er tømt.',
     'Component not found' => 'Komponent ikke fundet',
@@ -60,7 +60,7 @@ return [
     'General Settings' => 'Generelle indstillinger',
     'Default Slot Name' => 'Standard slot-navn',
     'Name of the default slot for component content' => 'Navnet på standardslotten til komponentindhold',
-    'Logging Settings' => 'Logningsindstillinger',
+    'Logging Settings' => 'Logindstillinger',
 
     // Settings: Discovery
     'Discovery' => 'Registrering',
@@ -115,7 +115,7 @@ return [
 
     // Settings: Interface
     'Interface' => 'Brugerflade',
-    'Interface Settings' => 'Brugerfladeindstillinger',
+    'Interface Settings' => 'Brugerflade-indstillinger',
 
     // Components: Index
     'Discovered Components' => 'Registrerede komponenter',
@@ -128,8 +128,15 @@ return [
     'Source Code' => 'Kildekode',
     'Usage Notes' => 'Brugsnoter',
     'Edit Props' => 'Rediger props',
+    'Desktop' => 'Skrivebord',
+    'Tablet (768px)' => 'Tablet (768px)',
+    'Mobile (375px)' => 'Mobil (375px)',
+    'Toggle dark mode' => 'Skift mørk tilstand',
+    'Refresh preview' => 'Opdater forhåndsvisning',
+    'Drag to resize' => 'Træk for at ændre størrelse',
 
     // Component Library (Documentation page)
+    'Component Documentation' => 'Komponentdokumentation',
     'Grid View' => 'Gittervisning',
     'List View' => 'Listevisning',
     'Export Docs' => 'Eksporter dokumentation',
@@ -165,28 +172,9 @@ return [
     'Schema Version' => 'Skemaversion',
     'Components Discovered' => 'Registrerede komponenter',
     'components' => 'komponenter',
-    'Cache Status' => 'Cachestatus',
+    'Cache Status' => 'Cache-status',
     'Usage Tracking' => 'Brugssporing',
 
     // Config overrides
-    'This is being overridden by the `allowInlineComponents` setting in the `config/component-manager.php` file.' => 'Dette tilsidesættes af indstillingen `allowInlineComponents` i filen `config/component-manager.php`.',
-    'This is being overridden by the `allowNesting` setting in the `config/component-manager.php` file.' => 'Dette tilsidesættes af indstillingen `allowNesting` i filen `config/component-manager.php`.',
-    'This is being overridden by the `cacheDuration` setting in the `config/component-manager.php` file.' => 'Dette tilsidesættes af indstillingen `cacheDuration` i filen `config/component-manager.php`.',
-    'This is being overridden by the `componentExtension` setting in the `config/component-manager.php` file.' => 'Dette tilsidesættes af indstillingen `componentExtension` i filen `config/component-manager.php`.',
-    'This is being overridden by the `componentPaths` setting in the `config/component-manager.php` file.' => 'Dette tilsidesættes af indstillingen `componentPaths` i filen `config/component-manager.php`.',
-    'This is being overridden by the `defaultPath` setting in the `config/component-manager.php` file.' => 'Dette tilsidesættes af indstillingen `defaultPath` i filen `config/component-manager.php`.',
-    'This is being overridden by the `defaultSlotName` setting in the `config/component-manager.php` file.' => 'Dette tilsidesættes af indstillingen `defaultSlotName` i filen `config/component-manager.php`.',
-    'This is being overridden by the `enableCache` setting in the `config/component-manager.php` file.' => 'Dette tilsidesættes af indstillingen `enableCache` i filen `config/component-manager.php`.',
-    'This is being overridden by the `enableComponentLibrary` setting in the `config/component-manager.php` file.' => 'Dette tilsidesættes af indstillingen `enableComponentLibrary` i filen `config/component-manager.php`.',
-    'This is being overridden by the `enableDebugMode` setting in the `config/component-manager.php` file.' => 'Dette tilsidesættes af indstillingen `enableDebugMode` i filen `config/component-manager.php`.',
-    'This is being overridden by the `enableDocumentation` setting in the `config/component-manager.php` file.' => 'Dette tilsidesættes af indstillingen `enableDocumentation` i filen `config/component-manager.php`.',
-    'This is being overridden by the `enableInheritance` setting in the `config/component-manager.php` file.' => 'Dette tilsidesættes af indstillingen `enableInheritance` i filen `config/component-manager.php`.',
-    'This is being overridden by the `enableLivePreview` setting in the `config/component-manager.php` file.' => 'Dette tilsidesættes af indstillingen `enableLivePreview` i filen `config/component-manager.php`.',
-    'This is being overridden by the `enablePropValidation` setting in the `config/component-manager.php` file.' => 'Dette tilsidesættes af indstillingen `enablePropValidation` i filen `config/component-manager.php`.',
-    'This is being overridden by the `enableUsageTracking` setting in the `config/component-manager.php` file.' => 'Dette tilsidesættes af indstillingen `enableUsageTracking` i filen `config/component-manager.php`.',
-    'This is being overridden by the `ignoreFolders` setting in the `config/component-manager.php` file.' => 'Dette tilsidesættes af indstillingen `ignoreFolders` i filen `config/component-manager.php`.',
-    'This is being overridden by the `ignorePatterns` setting in the `config/component-manager.php` file.' => 'Dette tilsidesættes af indstillingen `ignorePatterns` i filen `config/component-manager.php`.',
-    'This is being overridden by the `maxNestingDepth` setting in the `config/component-manager.php` file.' => 'Dette tilsidesættes af indstillingen `maxNestingDepth` i filen `config/component-manager.php`.',
-    'This is being overridden by the `metadataFields` setting in the `config/component-manager.php` file.' => 'Dette tilsidesættes af indstillingen `metadataFields` i filen `config/component-manager.php`.',
-    'This is being overridden by the `showComponentSource` setting in the `config/component-manager.php` file.' => 'Dette tilsidesættes af indstillingen `showComponentSource` i filen `config/component-manager.php`.',
+    'This is being overridden by the <code>{setting}</code> setting in <code>config/{handle}.php</code>.' => 'Dette tilsidesættes af indstillingen <code>{setting}</code> i <code>config/{handle}.php</code>.',
 ];

@@ -60,7 +60,7 @@ class ComponentsController extends Controller
         // Use Craft's element index
         return $this->renderTemplate('component-manager/components/_index', [
             'plugin' => $plugin,
-            'title' => 'Components',
+            'title' => Craft::t('component-manager', 'Components'),
             'pluginName' => $plugin->name,
             'elementType' => \lindemannrock\componentmanager\elements\Component::class,
         ]);
@@ -90,7 +90,7 @@ class ComponentsController extends Controller
         return $this->renderTemplate('component-manager/documentation/index', [
             'plugin' => $plugin,
             'documentation' => $documentation,
-            'title' => 'Component Documentation',
+            'title' => Craft::t('component-manager', 'Component Documentation'),
             'pluginName' => $plugin->name,
         ]);
     }

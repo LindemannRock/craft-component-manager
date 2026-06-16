@@ -60,7 +60,7 @@ return [
     'General Settings' => 'Definições gerais',
     'Default Slot Name' => 'Nome de slot predefinido',
     'Name of the default slot for component content' => 'Nome do slot predefinido para o conteúdo do componente',
-    'Logging Settings' => 'Definições de registo',
+    'Logging Settings' => 'Definições de log',
 
     // Settings: Discovery
     'Discovery' => 'Deteção',
@@ -115,7 +115,7 @@ return [
 
     // Settings: Interface
     'Interface' => 'Interface',
-    'Interface Settings' => 'Definições da interface',
+    'Interface Settings' => 'Definições de interface',
 
     // Components: Index
     'Discovered Components' => 'Componentes detetados',
@@ -128,8 +128,15 @@ return [
     'Source Code' => 'Código-fonte',
     'Usage Notes' => 'Notas de utilização',
     'Edit Props' => 'Editar props',
+    'Desktop' => 'Computador',
+    'Tablet (768px)' => 'Tablet (768px)',
+    'Mobile (375px)' => 'Telemóvel (375px)',
+    'Toggle dark mode' => 'Alternar modo escuro',
+    'Refresh preview' => 'Atualizar pré-visualização',
+    'Drag to resize' => 'Arrastar para redimensionar',
 
     // Component Library (Documentation page)
+    'Component Documentation' => 'Documentação de componentes',
     'Grid View' => 'Vista em grelha',
     'List View' => 'Vista em lista',
     'Export Docs' => 'Exportar documentação',
@@ -169,24 +176,5 @@ return [
     'Usage Tracking' => 'Monitorização de utilização',
 
     // Config overrides
-    'This is being overridden by the `allowInlineComponents` setting in the `config/component-manager.php` file.' => 'Esta definição está a ser substituída pela definição `allowInlineComponents` no ficheiro `config/component-manager.php`.',
-    'This is being overridden by the `allowNesting` setting in the `config/component-manager.php` file.' => 'Esta definição está a ser substituída pela definição `allowNesting` no ficheiro `config/component-manager.php`.',
-    'This is being overridden by the `cacheDuration` setting in the `config/component-manager.php` file.' => 'Esta definição está a ser substituída pela definição `cacheDuration` no ficheiro `config/component-manager.php`.',
-    'This is being overridden by the `componentExtension` setting in the `config/component-manager.php` file.' => 'Esta definição está a ser substituída pela definição `componentExtension` no ficheiro `config/component-manager.php`.',
-    'This is being overridden by the `componentPaths` setting in the `config/component-manager.php` file.' => 'Esta definição está a ser substituída pela definição `componentPaths` no ficheiro `config/component-manager.php`.',
-    'This is being overridden by the `defaultPath` setting in the `config/component-manager.php` file.' => 'Esta definição está a ser substituída pela definição `defaultPath` no ficheiro `config/component-manager.php`.',
-    'This is being overridden by the `defaultSlotName` setting in the `config/component-manager.php` file.' => 'Esta definição está a ser substituída pela definição `defaultSlotName` no ficheiro `config/component-manager.php`.',
-    'This is being overridden by the `enableCache` setting in the `config/component-manager.php` file.' => 'Esta definição está a ser substituída pela definição `enableCache` no ficheiro `config/component-manager.php`.',
-    'This is being overridden by the `enableComponentLibrary` setting in the `config/component-manager.php` file.' => 'Esta definição está a ser substituída pela definição `enableComponentLibrary` no ficheiro `config/component-manager.php`.',
-    'This is being overridden by the `enableDebugMode` setting in the `config/component-manager.php` file.' => 'Esta definição está a ser substituída pela definição `enableDebugMode` no ficheiro `config/component-manager.php`.',
-    'This is being overridden by the `enableDocumentation` setting in the `config/component-manager.php` file.' => 'Esta definição está a ser substituída pela definição `enableDocumentation` no ficheiro `config/component-manager.php`.',
-    'This is being overridden by the `enableInheritance` setting in the `config/component-manager.php` file.' => 'Esta definição está a ser substituída pela definição `enableInheritance` no ficheiro `config/component-manager.php`.',
-    'This is being overridden by the `enableLivePreview` setting in the `config/component-manager.php` file.' => 'Esta definição está a ser substituída pela definição `enableLivePreview` no ficheiro `config/component-manager.php`.',
-    'This is being overridden by the `enablePropValidation` setting in the `config/component-manager.php` file.' => 'Esta definição está a ser substituída pela definição `enablePropValidation` no ficheiro `config/component-manager.php`.',
-    'This is being overridden by the `enableUsageTracking` setting in the `config/component-manager.php` file.' => 'Esta definição está a ser substituída pela definição `enableUsageTracking` no ficheiro `config/component-manager.php`.',
-    'This is being overridden by the `ignoreFolders` setting in the `config/component-manager.php` file.' => 'Esta definição está a ser substituída pela definição `ignoreFolders` no ficheiro `config/component-manager.php`.',
-    'This is being overridden by the `ignorePatterns` setting in the `config/component-manager.php` file.' => 'Esta definição está a ser substituída pela definição `ignorePatterns` no ficheiro `config/component-manager.php`.',
-    'This is being overridden by the `maxNestingDepth` setting in the `config/component-manager.php` file.' => 'Esta definição está a ser substituída pela definição `maxNestingDepth` no ficheiro `config/component-manager.php`.',
-    'This is being overridden by the `metadataFields` setting in the `config/component-manager.php` file.' => 'Esta definição está a ser substituída pela definição `metadataFields` no ficheiro `config/component-manager.php`.',
-    'This is being overridden by the `showComponentSource` setting in the `config/component-manager.php` file.' => 'Esta definição está a ser substituída pela definição `showComponentSource` no ficheiro `config/component-manager.php`.',
+    'This is being overridden by the <code>{setting}</code> setting in <code>config/{handle}.php</code>.' => 'Este valor está a ser substituído pela configuração <code>{setting}</code> em <code>config/{handle}.php</code>.',
 ];

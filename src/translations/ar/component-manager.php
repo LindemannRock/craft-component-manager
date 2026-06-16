@@ -24,8 +24,8 @@ return [
     // Common
     'Yes' => 'نعم',
     'No' => 'لا',
-    'Enabled' => 'مُفعَّل',
-    'Disabled' => 'مُعطَّل',
+    'Enabled' => 'مفعّل',
+    'Disabled' => 'معطّل',
     'Default' => 'افتراضي',
     'Required' => 'مطلوب',
     'Example' => 'مثال',
@@ -50,7 +50,7 @@ return [
 
     // Controller messages
     'Settings saved.' => 'تم حفظ الإعدادات.',
-    'Could not save settings.' => 'تعذر حفظ الإعدادات.',
+    'Could not save settings.' => 'تعذّر حفظ الإعدادات.',
     'Component documentation is disabled. Enable it in the plugin settings.' => 'وثائق المكونات معطّلة. قم بتفعيلها في إعدادات الإضافة.',
     'Component cache cleared successfully.' => 'تم مسح Cache المكونات بنجاح.',
     'Component not found' => 'لم يتم العثور على المكون',
@@ -60,7 +60,7 @@ return [
     'General Settings' => 'الإعدادات العامة',
     'Default Slot Name' => 'اسم Slot الافتراضي',
     'Name of the default slot for component content' => 'اسم Slot الافتراضي لمحتوى المكون',
-    'Logging Settings' => 'إعدادات السجل',
+    'Logging Settings' => 'إعدادات التسجيل',
 
     // Settings: Discovery
     'Discovery' => 'الاكتشاف',
@@ -128,13 +128,20 @@ return [
     'Source Code' => 'الكود المصدري',
     'Usage Notes' => 'ملاحظات الاستخدام',
     'Edit Props' => 'تحرير Props',
+    'Desktop' => 'سطح المكتب',
+    'Tablet (768px)' => 'جهاز لوحي (768px)',
+    'Mobile (375px)' => 'جوال (375px)',
+    'Toggle dark mode' => 'تبديل الوضع الداكن',
+    'Refresh preview' => 'تحديث المعاينة',
+    'Drag to resize' => 'اسحب لتغيير الحجم',
 
     // Component Library (Documentation page)
+    'Component Documentation' => 'وثائق المكونات',
     'Grid View' => 'عرض الشبكة',
     'List View' => 'عرض القائمة',
     'Export Docs' => 'تصدير الوثائق',
     'Quick Navigation' => 'التنقل السريع',
-    'Preview' => 'المعاينة',
+    'Preview' => 'معاينة',
     'Code' => 'الكود',
     'Component Preview' => 'معاينة المكون',
     'No Components Found' => 'لم يتم العثور على مكونات',
@@ -169,24 +176,5 @@ return [
     'Usage Tracking' => 'تتبع الاستخدام',
 
     // Config overrides
-    'This is being overridden by the `allowInlineComponents` setting in the `config/component-manager.php` file.' => 'يتم تجاوز هذا بواسطة الإعداد `allowInlineComponents` في ملف `config/component-manager.php`.',
-    'This is being overridden by the `allowNesting` setting in the `config/component-manager.php` file.' => 'يتم تجاوز هذا بواسطة الإعداد `allowNesting` في ملف `config/component-manager.php`.',
-    'This is being overridden by the `cacheDuration` setting in the `config/component-manager.php` file.' => 'يتم تجاوز هذا بواسطة الإعداد `cacheDuration` في ملف `config/component-manager.php`.',
-    'This is being overridden by the `componentExtension` setting in the `config/component-manager.php` file.' => 'يتم تجاوز هذا بواسطة الإعداد `componentExtension` في ملف `config/component-manager.php`.',
-    'This is being overridden by the `componentPaths` setting in the `config/component-manager.php` file.' => 'يتم تجاوز هذا بواسطة الإعداد `componentPaths` في ملف `config/component-manager.php`.',
-    'This is being overridden by the `defaultPath` setting in the `config/component-manager.php` file.' => 'يتم تجاوز هذا بواسطة الإعداد `defaultPath` في ملف `config/component-manager.php`.',
-    'This is being overridden by the `defaultSlotName` setting in the `config/component-manager.php` file.' => 'يتم تجاوز هذا بواسطة الإعداد `defaultSlotName` في ملف `config/component-manager.php`.',
-    'This is being overridden by the `enableCache` setting in the `config/component-manager.php` file.' => 'يتم تجاوز هذا بواسطة الإعداد `enableCache` في ملف `config/component-manager.php`.',
-    'This is being overridden by the `enableComponentLibrary` setting in the `config/component-manager.php` file.' => 'يتم تجاوز هذا بواسطة الإعداد `enableComponentLibrary` في ملف `config/component-manager.php`.',
-    'This is being overridden by the `enableDebugMode` setting in the `config/component-manager.php` file.' => 'يتم تجاوز هذا بواسطة الإعداد `enableDebugMode` في ملف `config/component-manager.php`.',
-    'This is being overridden by the `enableDocumentation` setting in the `config/component-manager.php` file.' => 'يتم تجاوز هذا بواسطة الإعداد `enableDocumentation` في ملف `config/component-manager.php`.',
-    'This is being overridden by the `enableInheritance` setting in the `config/component-manager.php` file.' => 'يتم تجاوز هذا بواسطة الإعداد `enableInheritance` في ملف `config/component-manager.php`.',
-    'This is being overridden by the `enableLivePreview` setting in the `config/component-manager.php` file.' => 'يتم تجاوز هذا بواسطة الإعداد `enableLivePreview` في ملف `config/component-manager.php`.',
-    'This is being overridden by the `enablePropValidation` setting in the `config/component-manager.php` file.' => 'يتم تجاوز هذا بواسطة الإعداد `enablePropValidation` في ملف `config/component-manager.php`.',
-    'This is being overridden by the `enableUsageTracking` setting in the `config/component-manager.php` file.' => 'يتم تجاوز هذا بواسطة الإعداد `enableUsageTracking` في ملف `config/component-manager.php`.',
-    'This is being overridden by the `ignoreFolders` setting in the `config/component-manager.php` file.' => 'يتم تجاوز هذا بواسطة الإعداد `ignoreFolders` في ملف `config/component-manager.php`.',
-    'This is being overridden by the `ignorePatterns` setting in the `config/component-manager.php` file.' => 'يتم تجاوز هذا بواسطة الإعداد `ignorePatterns` في ملف `config/component-manager.php`.',
-    'This is being overridden by the `maxNestingDepth` setting in the `config/component-manager.php` file.' => 'يتم تجاوز هذا بواسطة الإعداد `maxNestingDepth` في ملف `config/component-manager.php`.',
-    'This is being overridden by the `metadataFields` setting in the `config/component-manager.php` file.' => 'يتم تجاوز هذا بواسطة الإعداد `metadataFields` في ملف `config/component-manager.php`.',
-    'This is being overridden by the `showComponentSource` setting in the `config/component-manager.php` file.' => 'يتم تجاوز هذا بواسطة الإعداد `showComponentSource` في ملف `config/component-manager.php`.',
+    'This is being overridden by the <code>{setting}</code> setting in <code>config/{handle}.php</code>.' => 'يتم تجاوز هذا الإعداد بواسطة إعداد <code>{setting}</code> في <code>config/{handle}.php</code>.',
 ];

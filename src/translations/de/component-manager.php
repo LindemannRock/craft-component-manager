@@ -60,7 +60,7 @@ return [
     'General Settings' => 'Allgemeine Einstellungen',
     'Default Slot Name' => 'Standard-Slot-Name',
     'Name of the default slot for component content' => 'Name des Standard-Slots für Komponenten-Inhalt',
-    'Logging Settings' => 'Protokoll-Einstellungen',
+    'Logging Settings' => 'Protokollierungseinstellungen',
 
     // Settings: Discovery
     'Discovery' => 'Erkennung',
@@ -128,8 +128,15 @@ return [
     'Source Code' => 'Quellcode',
     'Usage Notes' => 'Nutzungshinweise',
     'Edit Props' => 'Props bearbeiten',
+    'Desktop' => 'Desktop',
+    'Tablet (768px)' => 'Tablet (768px)',
+    'Mobile (375px)' => 'Mobil (375px)',
+    'Toggle dark mode' => 'Dunkelmodus umschalten',
+    'Refresh preview' => 'Vorschau aktualisieren',
+    'Drag to resize' => 'Ziehen zur Größenänderung',
 
     // Component Library (Documentation page)
+    'Component Documentation' => 'Komponentendokumentation',
     'Grid View' => 'Raster-Ansicht',
     'List View' => 'Listen-Ansicht',
     'Export Docs' => 'Dokumentation exportieren',
@@ -169,24 +176,5 @@ return [
     'Usage Tracking' => 'Nutzungsverfolgung',
 
     // Config overrides
-    'This is being overridden by the `allowInlineComponents` setting in the `config/component-manager.php` file.' => 'Dies wird durch die Einstellung `allowInlineComponents` in der Datei `config/component-manager.php` überschrieben.',
-    'This is being overridden by the `allowNesting` setting in the `config/component-manager.php` file.' => 'Dies wird durch die Einstellung `allowNesting` in der Datei `config/component-manager.php` überschrieben.',
-    'This is being overridden by the `cacheDuration` setting in the `config/component-manager.php` file.' => 'Dies wird durch die Einstellung `cacheDuration` in der Datei `config/component-manager.php` überschrieben.',
-    'This is being overridden by the `componentExtension` setting in the `config/component-manager.php` file.' => 'Dies wird durch die Einstellung `componentExtension` in der Datei `config/component-manager.php` überschrieben.',
-    'This is being overridden by the `componentPaths` setting in the `config/component-manager.php` file.' => 'Dies wird durch die Einstellung `componentPaths` in der Datei `config/component-manager.php` überschrieben.',
-    'This is being overridden by the `defaultPath` setting in the `config/component-manager.php` file.' => 'Dies wird durch die Einstellung `defaultPath` in der Datei `config/component-manager.php` überschrieben.',
-    'This is being overridden by the `defaultSlotName` setting in the `config/component-manager.php` file.' => 'Dies wird durch die Einstellung `defaultSlotName` in der Datei `config/component-manager.php` überschrieben.',
-    'This is being overridden by the `enableCache` setting in the `config/component-manager.php` file.' => 'Dies wird durch die Einstellung `enableCache` in der Datei `config/component-manager.php` überschrieben.',
-    'This is being overridden by the `enableComponentLibrary` setting in the `config/component-manager.php` file.' => 'Dies wird durch die Einstellung `enableComponentLibrary` in der Datei `config/component-manager.php` überschrieben.',
-    'This is being overridden by the `enableDebugMode` setting in the `config/component-manager.php` file.' => 'Dies wird durch die Einstellung `enableDebugMode` in der Datei `config/component-manager.php` überschrieben.',
-    'This is being overridden by the `enableDocumentation` setting in the `config/component-manager.php` file.' => 'Dies wird durch die Einstellung `enableDocumentation` in der Datei `config/component-manager.php` überschrieben.',
-    'This is being overridden by the `enableInheritance` setting in the `config/component-manager.php` file.' => 'Dies wird durch die Einstellung `enableInheritance` in der Datei `config/component-manager.php` überschrieben.',
-    'This is being overridden by the `enableLivePreview` setting in the `config/component-manager.php` file.' => 'Dies wird durch die Einstellung `enableLivePreview` in der Datei `config/component-manager.php` überschrieben.',
-    'This is being overridden by the `enablePropValidation` setting in the `config/component-manager.php` file.' => 'Dies wird durch die Einstellung `enablePropValidation` in der Datei `config/component-manager.php` überschrieben.',
-    'This is being overridden by the `enableUsageTracking` setting in the `config/component-manager.php` file.' => 'Dies wird durch die Einstellung `enableUsageTracking` in der Datei `config/component-manager.php` überschrieben.',
-    'This is being overridden by the `ignoreFolders` setting in the `config/component-manager.php` file.' => 'Dies wird durch die Einstellung `ignoreFolders` in der Datei `config/component-manager.php` überschrieben.',
-    'This is being overridden by the `ignorePatterns` setting in the `config/component-manager.php` file.' => 'Dies wird durch die Einstellung `ignorePatterns` in der Datei `config/component-manager.php` überschrieben.',
-    'This is being overridden by the `maxNestingDepth` setting in the `config/component-manager.php` file.' => 'Dies wird durch die Einstellung `maxNestingDepth` in der Datei `config/component-manager.php` überschrieben.',
-    'This is being overridden by the `metadataFields` setting in the `config/component-manager.php` file.' => 'Dies wird durch die Einstellung `metadataFields` in der Datei `config/component-manager.php` überschrieben.',
-    'This is being overridden by the `showComponentSource` setting in the `config/component-manager.php` file.' => 'Dies wird durch die Einstellung `showComponentSource` in der Datei `config/component-manager.php` überschrieben.',
+    'This is being overridden by the <code>{setting}</code> setting in <code>config/{handle}.php</code>.' => 'Diese Einstellung wird durch <code>{setting}</code> in <code>config/{handle}.php</code> überschrieben.',
 ];

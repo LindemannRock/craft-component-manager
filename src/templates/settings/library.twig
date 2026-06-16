@@ -33,7 +33,7 @@
             id: 'enableComponentLibrary',
             name: 'settings[enableComponentLibrary]',
             on: settings.enableComponentLibrary,
-            warning: settings.isOverriddenByConfig('enableComponentLibrary') ? 'This is being overridden by the `enableComponentLibrary` setting in the `config/component-manager.php` file.'|t('component-manager'),
+            warning: settings.isOverriddenByConfig('enableComponentLibrary') ? 'This is being overridden by the <code>{setting}</code> setting in <code>config/{handle}.php</code>.'|t('component-manager', { setting: 'enableComponentLibrary', handle: 'component-manager' })|raw,
             disabled: settings.isOverriddenByConfig('enableComponentLibrary'),
             errors: settings.getErrors('enableComponentLibrary')
         }) }}
@@ -44,7 +44,7 @@
             id: 'showComponentSource',
             name: 'settings[showComponentSource]',
             on: settings.showComponentSource,
-            warning: settings.isOverriddenByConfig('showComponentSource') ? 'This is being overridden by the `showComponentSource` setting in the `config/component-manager.php` file.'|t('component-manager'),
+            warning: settings.isOverriddenByConfig('showComponentSource') ? 'This is being overridden by the <code>{setting}</code> setting in <code>config/{handle}.php</code>.'|t('component-manager', { setting: 'showComponentSource', handle: 'component-manager' })|raw,
             disabled: settings.isOverriddenByConfig('showComponentSource'),
             errors: settings.getErrors('showComponentSource')
         }) }}
@@ -55,7 +55,7 @@
             id: 'enableLivePreview',
             name: 'settings[enableLivePreview]',
             on: settings.enableLivePreview,
-            warning: settings.isOverriddenByConfig('enableLivePreview') ? 'This is being overridden by the `enableLivePreview` setting in the `config/component-manager.php` file.'|t('component-manager'),
+            warning: settings.isOverriddenByConfig('enableLivePreview') ? 'This is being overridden by the <code>{setting}</code> setting in <code>config/{handle}.php</code>.'|t('component-manager', { setting: 'enableLivePreview', handle: 'component-manager' })|raw,
             disabled: settings.isOverriddenByConfig('enableLivePreview'),
             errors: settings.getErrors('enableLivePreview')
         }) }}
@@ -68,7 +68,7 @@
             value: settings.metadataFields|join("\n"),
             rows: 5,
             placeholder: "description\ncategory\nversion\nauthor\ntags",
-            warning: settings.isOverriddenByConfig('metadataFields') ? 'This is being overridden by the `metadataFields` setting in the `config/component-manager.php` file.'|t('component-manager'),
+            warning: settings.isOverriddenByConfig('metadataFields') ? 'This is being overridden by the <code>{setting}</code> setting in <code>config/{handle}.php</code>.'|t('component-manager', { setting: 'metadataFields', handle: 'component-manager' })|raw,
             disabled: settings.isOverriddenByConfig('metadataFields'),
             errors: settings.getErrors('metadataFields')
         }) }}

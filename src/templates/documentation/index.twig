@@ -50,7 +50,7 @@
                 <h2>{{ 'Quick Navigation'|t('component-manager') }}</h2>
                 <div class="category-pills">
                     <button class="pill active" data-category="all">
-                        All Components
+                        {{ 'All Components'|t('component-manager') }}
                         <span class="count">{{ documentation|length }}</span>
                     </button>
                     {% for category, components in grouped %}
@@ -164,7 +164,7 @@
                                         <div class="quick-info">
                                             {% if doc.slots|length > 0 %}
                                                 <div class="info-item">
-                                                    <strong>Slots:</strong>
+                                                    <strong>{{ 'Slots'|t('component-manager') }}:</strong>
                                                     <span class="slots-list">
                                                         {% for slot in doc.slots %}
                                                             {% if slot is iterable %}
@@ -177,7 +177,7 @@
                                                 </div>
                                             {% endif %}
                                             <div class="info-item">
-                                                <strong>Path:</strong>
+                                                <strong>{{ 'Path'|t('component-manager') }}:</strong>
                                                 <code class="small">{{ doc.path }}</code>
                                             </div>
                                         </div>

@@ -35,7 +35,7 @@
             value: settings.componentPaths|join("\n"),
             rows: 4,
             placeholder: "_components\ncomponents\nsrc/components",
-            warning: settings.isOverriddenByConfig('componentPaths') ? 'This is being overridden by the `componentPaths` setting in the `config/component-manager.php` file.'|t('component-manager'),
+            warning: settings.isOverriddenByConfig('componentPaths') ? 'This is being overridden by the <code>{setting}</code> setting in <code>config/{handle}.php</code>.'|t('component-manager', { setting: 'componentPaths', handle: 'component-manager' })|raw,
             disabled: settings.isOverriddenByConfig('componentPaths'),
             errors: settings.getErrors('componentPaths')
         }) }}
@@ -49,7 +49,7 @@
             placeholder: '_components',
             suggestEnvVars: true,
             suggestAliases: true,
-            warning: settings.isOverriddenByConfig('defaultPath') ? 'This is being overridden by the `defaultPath` setting in the `config/component-manager.php` file.'|t('component-manager'),
+            warning: settings.isOverriddenByConfig('defaultPath') ? 'This is being overridden by the <code>{setting}</code> setting in <code>config/{handle}.php</code>.'|t('component-manager', { setting: 'defaultPath', handle: 'component-manager' })|raw,
             disabled: settings.isOverriddenByConfig('defaultPath'),
             errors: settings.getErrors('defaultPath')
         }) }}
@@ -61,7 +61,7 @@
             name: 'settings[componentExtension]',
             value: settings.componentExtension,
             placeholder: 'twig',
-            warning: settings.isOverriddenByConfig('componentExtension') ? 'This is being overridden by the `componentExtension` setting in the `config/component-manager.php` file.'|t('component-manager'),
+            warning: settings.isOverriddenByConfig('componentExtension') ? 'This is being overridden by the <code>{setting}</code> setting in <code>config/{handle}.php</code>.'|t('component-manager', { setting: 'componentExtension', handle: 'component-manager' })|raw,
             disabled: settings.isOverriddenByConfig('componentExtension'),
             errors: settings.getErrors('componentExtension')
         }) }}

@@ -33,7 +33,7 @@
             id: 'allowNesting',
             name: 'settings[allowNesting]',
             on: settings.allowNesting,
-            warning: settings.isOverriddenByConfig('allowNesting') ? 'This is being overridden by the `allowNesting` setting in the `config/component-manager.php` file.'|t('component-manager'),
+            warning: settings.isOverriddenByConfig('allowNesting') ? 'This is being overridden by the <code>{setting}</code> setting in <code>config/{handle}.php</code>.'|t('component-manager', { setting: 'allowNesting', handle: 'component-manager' })|raw,
             disabled: settings.isOverriddenByConfig('allowNesting'),
             errors: settings.getErrors('allowNesting')
         }) }}
@@ -46,7 +46,7 @@
             value: settings.maxNestingDepth,
             type: 'number',
             min: 0,
-            warning: settings.isOverriddenByConfig('maxNestingDepth') ? 'This is being overridden by the `maxNestingDepth` setting in the `config/component-manager.php` file.'|t('component-manager'),
+            warning: settings.isOverriddenByConfig('maxNestingDepth') ? 'This is being overridden by the <code>{setting}</code> setting in <code>config/{handle}.php</code>.'|t('component-manager', { setting: 'maxNestingDepth', handle: 'component-manager' })|raw,
             disabled: settings.isOverriddenByConfig('maxNestingDepth'),
             errors: settings.getErrors('maxNestingDepth')
         }) }}
@@ -59,7 +59,7 @@
             value: settings.ignoreFolders|join("\n"),
             rows: 5,
             placeholder: "node_modules\n.git\nvendor\ndist\nbuild",
-            warning: settings.isOverriddenByConfig('ignoreFolders') ? 'This is being overridden by the `ignoreFolders` setting in the `config/component-manager.php` file.'|t('component-manager'),
+            warning: settings.isOverriddenByConfig('ignoreFolders') ? 'This is being overridden by the <code>{setting}</code> setting in <code>config/{handle}.php</code>.'|t('component-manager', { setting: 'ignoreFolders', handle: 'component-manager' })|raw,
             disabled: settings.isOverriddenByConfig('ignoreFolders'),
             errors: settings.getErrors('ignoreFolders')
         }) }}
@@ -72,7 +72,7 @@
             value: settings.ignorePatterns|join("\n"),
             rows: 3,
             placeholder: "*.test.twig\n*.spec.twig\n_*",
-            warning: settings.isOverriddenByConfig('ignorePatterns') ? 'This is being overridden by the `ignorePatterns` setting in the `config/component-manager.php` file.'|t('component-manager'),
+            warning: settings.isOverriddenByConfig('ignorePatterns') ? 'This is being overridden by the <code>{setting}</code> setting in <code>config/{handle}.php</code>.'|t('component-manager', { setting: 'ignorePatterns', handle: 'component-manager' })|raw,
             disabled: settings.isOverriddenByConfig('ignorePatterns'),
             errors: settings.getErrors('ignorePatterns')
         }) }}

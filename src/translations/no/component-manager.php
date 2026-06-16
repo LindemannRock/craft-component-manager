@@ -49,7 +49,7 @@ return [
     'Slots' => 'Slots',
 
     // Controller messages
-    'Settings saved.' => 'Innstillingene er lagret.',
+    'Settings saved.' => 'Innstillinger lagret.',
     'Could not save settings.' => 'Kunne ikke lagre innstillingene.',
     'Component documentation is disabled. Enable it in the plugin settings.' => 'Komponentdokumentasjon er deaktivert. Aktiver den i plugin-innstillingene.',
     'Component cache cleared successfully.' => 'Komponent-cachen er tømt.',
@@ -128,8 +128,15 @@ return [
     'Source Code' => 'Kildekode',
     'Usage Notes' => 'Bruksnotater',
     'Edit Props' => 'Rediger props',
+    'Desktop' => 'Skrivebord',
+    'Tablet (768px)' => 'Nettbrett (768px)',
+    'Mobile (375px)' => 'Mobil (375px)',
+    'Toggle dark mode' => 'Veksle mørk modus',
+    'Refresh preview' => 'Oppdater forhåndsvisning',
+    'Drag to resize' => 'Dra for å endre størrelse',
 
     // Component Library (Documentation page)
+    'Component Documentation' => 'Komponentdokumentasjon',
     'Grid View' => 'Rutenettvisning',
     'List View' => 'Listevisning',
     'Export Docs' => 'Eksporter dokumentasjon',
@@ -169,24 +176,5 @@ return [
     'Usage Tracking' => 'Bruksporing',
 
     // Config overrides
-    'This is being overridden by the `allowInlineComponents` setting in the `config/component-manager.php` file.' => 'Dette overstyres av innstillingen `allowInlineComponents` i filen `config/component-manager.php`.',
-    'This is being overridden by the `allowNesting` setting in the `config/component-manager.php` file.' => 'Dette overstyres av innstillingen `allowNesting` i filen `config/component-manager.php`.',
-    'This is being overridden by the `cacheDuration` setting in the `config/component-manager.php` file.' => 'Dette overstyres av innstillingen `cacheDuration` i filen `config/component-manager.php`.',
-    'This is being overridden by the `componentExtension` setting in the `config/component-manager.php` file.' => 'Dette overstyres av innstillingen `componentExtension` i filen `config/component-manager.php`.',
-    'This is being overridden by the `componentPaths` setting in the `config/component-manager.php` file.' => 'Dette overstyres av innstillingen `componentPaths` i filen `config/component-manager.php`.',
-    'This is being overridden by the `defaultPath` setting in the `config/component-manager.php` file.' => 'Dette overstyres av innstillingen `defaultPath` i filen `config/component-manager.php`.',
-    'This is being overridden by the `defaultSlotName` setting in the `config/component-manager.php` file.' => 'Dette overstyres av innstillingen `defaultSlotName` i filen `config/component-manager.php`.',
-    'This is being overridden by the `enableCache` setting in the `config/component-manager.php` file.' => 'Dette overstyres av innstillingen `enableCache` i filen `config/component-manager.php`.',
-    'This is being overridden by the `enableComponentLibrary` setting in the `config/component-manager.php` file.' => 'Dette overstyres av innstillingen `enableComponentLibrary` i filen `config/component-manager.php`.',
-    'This is being overridden by the `enableDebugMode` setting in the `config/component-manager.php` file.' => 'Dette overstyres av innstillingen `enableDebugMode` i filen `config/component-manager.php`.',
-    'This is being overridden by the `enableDocumentation` setting in the `config/component-manager.php` file.' => 'Dette overstyres av innstillingen `enableDocumentation` i filen `config/component-manager.php`.',
-    'This is being overridden by the `enableInheritance` setting in the `config/component-manager.php` file.' => 'Dette overstyres av innstillingen `enableInheritance` i filen `config/component-manager.php`.',
-    'This is being overridden by the `enableLivePreview` setting in the `config/component-manager.php` file.' => 'Dette overstyres av innstillingen `enableLivePreview` i filen `config/component-manager.php`.',
-    'This is being overridden by the `enablePropValidation` setting in the `config/component-manager.php` file.' => 'Dette overstyres av innstillingen `enablePropValidation` i filen `config/component-manager.php`.',
-    'This is being overridden by the `enableUsageTracking` setting in the `config/component-manager.php` file.' => 'Dette overstyres av innstillingen `enableUsageTracking` i filen `config/component-manager.php`.',
-    'This is being overridden by the `ignoreFolders` setting in the `config/component-manager.php` file.' => 'Dette overstyres av innstillingen `ignoreFolders` i filen `config/component-manager.php`.',
-    'This is being overridden by the `ignorePatterns` setting in the `config/component-manager.php` file.' => 'Dette overstyres av innstillingen `ignorePatterns` i filen `config/component-manager.php`.',
-    'This is being overridden by the `maxNestingDepth` setting in the `config/component-manager.php` file.' => 'Dette overstyres av innstillingen `maxNestingDepth` i filen `config/component-manager.php`.',
-    'This is being overridden by the `metadataFields` setting in the `config/component-manager.php` file.' => 'Dette overstyres av innstillingen `metadataFields` i filen `config/component-manager.php`.',
-    'This is being overridden by the `showComponentSource` setting in the `config/component-manager.php` file.' => 'Dette overstyres av innstillingen `showComponentSource` i filen `config/component-manager.php`.',
+    'This is being overridden by the <code>{setting}</code> setting in <code>config/{handle}.php</code>.' => 'Denne innstillingen overstyres av <code>{setting}</code> i <code>config/{handle}.php</code>.',
 ];

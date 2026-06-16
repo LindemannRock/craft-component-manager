@@ -39,7 +39,7 @@
             name: 'settings[defaultSlotName]',
             value: settings.defaultSlotName,
             placeholder: 'default',
-            warning: settings.isOverriddenByConfig('defaultSlotName') ? 'This is being overridden by the `defaultSlotName` setting in the `config/component-manager.php` file.'|t('component-manager'),
+            warning: settings.isOverriddenByConfig('defaultSlotName') ? 'This is being overridden by the <code>{setting}</code> setting in <code>config/{handle}.php</code>.'|t('component-manager', { setting: 'defaultSlotName', handle: 'component-manager' })|raw,
             disabled: settings.isOverriddenByConfig('defaultSlotName'),
             errors: settings.getErrors('defaultSlotName')
         }) }}
