@@ -1,5 +1,14 @@
 # Changelog
 
+## [5.7.1](https://github.com/LindemannRock/craft-component-manager/compare/v5.7.0...v5.7.1) - 2026-06-18
+
+
+### Fixed
+
+* enforce CP permissions on unguarded controller actions ([6c80fe3](https://github.com/LindemannRock/craft-component-manager/commit/6c80fe3e124848dfe457aeb72efa808d7762c783))
+* **i18n:** correct Swedish translation for 'Preview' ([0e312d5](https://github.com/LindemannRock/craft-component-manager/commit/0e312d572ffdb8c17dc1a605f78948c4559b452b))
+* **i18n:** correct translations across multiple locales ([74477e5](https://github.com/LindemannRock/craft-component-manager/commit/74477e5cfb0e3697eba6e4d890b030e18c6ca470))
+
 ## [5.7.0](https://github.com/LindemannRock/craft-component-manager/compare/v5.6.0...v5.7.0) - 2026-06-07
 
 
