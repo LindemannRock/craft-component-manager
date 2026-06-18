@@ -141,7 +141,7 @@ return [
     'List View' => 'Listvy',
     'Export Docs' => 'Exportera dokumentation',
     'Quick Navigation' => 'Snabbnavigering',
-    'Preview' => 'Förhandsgranskning',
+    'Preview' => 'Förhandsvisning',
     'Code' => 'Kod',
     'Component Preview' => 'Komponentförhandsgranskning',
     'No Components Found' => 'Inga komponenter hittades',
